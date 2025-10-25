@@ -1,0 +1,22 @@
+[package]
+name = "taofs-fuse"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "taofs-mount"
+path = "src/main.rs"
+
+[dependencies]
+fuser = { workspace = true }
+libc = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+parking_lot = { workspace = true }
+
+taofs-core = { path = "../taofs-core" }

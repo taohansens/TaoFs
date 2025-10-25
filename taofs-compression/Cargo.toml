@@ -1,0 +1,11 @@
+[package]
+name = "taofs-compression"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+zstd = { workspace = true }
+lz4 = { workspace = true }
+brotli = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

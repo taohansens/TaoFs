@@ -1,0 +1,29 @@
+[package]
+name = "taofs-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+async-trait = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+bincode = { workspace = true }
+blake3 = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+bytes = { workspace = true }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+dashmap = { workspace = true }
+crossbeam = { workspace = true }
+rocksdb = { workspace = true }
+hex = { workspace = true }
+
+taofs-crypto = { path = "../taofs-crypto" }
+taofs-compression = { path = "../taofs-compression" }
+
+[dev-dependencies]
+tempfile = { workspace = true }

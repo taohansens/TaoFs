@@ -1,0 +1,9 @@
+[package]
+name = "taofs-cache"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+dashmap = { workspace = true }
+parking_lot = { workspace = true }
